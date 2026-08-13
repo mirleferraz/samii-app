@@ -1,0 +1,13 @@
+{
+  "name": "samii-secure-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "jose": "^6.2.4",
+    "postgres": "^3.4.9"
+  }
+}
